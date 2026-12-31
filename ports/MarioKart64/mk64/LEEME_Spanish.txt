@@ -63,3 +63,6 @@ SpaghettiKart (HarbourMasters) como referencia. El dibujado, la carga de la ROM,
 el sonido, los mods y las traducciones de este port son nuevos. Letras de otros
 alfabetos: GNU Unifont. Es para uso
 personal: no lo publiques ni lo subas junto con la ROM.
+
+DESARROLLO
+humbertinione en GitHub como desarrollador principal del proyecto port de mario kart 64 al igual que MartStartIV en GitHub como beta tester, indicaciones e sugerencia de soluciones de errores dentro del desarrollo adaptado para las clones que soporte TreeFrogUI, se utilizo IA para el desarrollo de port como tal
